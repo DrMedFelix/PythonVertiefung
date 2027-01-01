@@ -1,4 +1,4 @@
-# PythonVertiefung – SHVV / SAMS Daten-Explorer
+# PythonVertiefung
 
 Tool zur Verarbeitung, Auswertung und interaktiven Ansicht von SHVV/SAMS-Volleyball-Spielplänen (inkl. Team-Statistiken, Filterung und Ausreißer-Erkennung).
 
