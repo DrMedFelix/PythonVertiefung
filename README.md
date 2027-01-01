@@ -1,3 +1,5 @@
 # PythonVertiefung
 
-Hallo123
+Frontend: Viktoria
+Datensammeln,Logik/backend: Felix
+Logik/Backend, Design: Erva
