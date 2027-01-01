@@ -3,9 +3,9 @@
 Tool zur Verarbeitung, Auswertung und interaktiven Ansicht von SHVV/SAMS-Volleyball-Spielplänen (inkl. Team-Statistiken, Filterung und Ausreißer-Erkennung).
 
 ## Team & Zuständigkeiten
-* **Frontend** Viktoria
+* **Frontend:** Viktoria
 * **Logik/Backend & Datensammlung:** Felix
-* ***Logik/Backend & Design:** Erva
+* **Logik/Backend & Design:** Erva
 
 ## Projektstruktur
 * `data/` – Spielplan-CSVs (UTF-8, Semikolon-getrennt)
