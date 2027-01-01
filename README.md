@@ -1,8 +1,19 @@
-# PythonVertiefung
+# PythonVertiefung – SHVV / SAMS Daten-Explorer
 
-Frontend: Viktoria
-Datensammeln,Logik/backend: Felix
-Logik/Backend, Design: Erva
+Tool zur Verarbeitung, Auswertung und interaktiven Ansicht von SHVV/SAMS-Volleyball-Spielplänen (inkl. Team-Statistiken, Filterung und Ausreißer-Erkennung).
 
+## Team & Zuständigkeiten
+* **Frontend & Datensammeln:** Viktoria
+* **Logik & Backend:** Felix
+* **Design:** Erva
 
-requirements.txt liegt in : [src/requirements.txt](src/requirements.txt)
+## Projektstruktur
+* `data/` – Spielplan-CSVs (UTF-8, Semikolon-getrennt)
+* `script/data_loader.py` – Streaming-Loader, SAMS-Spaltenmapping, Liga-Normalisierung & Deduplizierung
+* `script/stream_analytics.py` – Kennzahlen, Auswertungen & Tabellenformatierung
+* `script/tab_data_explorer.py` – Streamlit-Explorer (Filter, KPIs, Upload, manuelle Eingabe, Team-Statistik)
+* `src/requirements.txt` – Python-Abhängigkeiten
+
+## Installation
+```powershell
+pip install -r src/requirements.txt
