@@ -158,7 +158,9 @@ class AnalyticsTableFormatter:
             [
                 match.match_number,
                 match.matchday,
-                match.kickoff.strftime("%d.%m.%Y %H:%M") if match.kickoff is not None else "-",
+                match.kickoff.strftime("%d.%m.%Y %H:%M")
+                if match.kickoff is not None
+                else (match.kickoff_raw or "-"),
                 f"{match.team1} vs. {match.team2}",
                 match.raw_result,
                 match.total_duration_min if match.total_duration_min is not None else "-",
